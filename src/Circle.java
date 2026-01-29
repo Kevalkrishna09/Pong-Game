@@ -23,7 +23,7 @@ public class Circle  {
     }
     private void init(){
         CIRCLE_X = random.nextInt((screenWidth) + 1);
-        CIRCLE_Y = random.nextInt((screenHeight)+1);
+        CIRCLE_Y = random.nextInt(0,(screenHeight/2));
     }
 
     Shape shape(){
